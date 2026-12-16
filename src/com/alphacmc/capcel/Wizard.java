@@ -29,4 +29,16 @@ public Wand getWand() {
 public void setWand(Wand wand) {
     this.wand = wand;
 }
+
+    public int getHp() {
+        return this.hp;
+    }
+
+    public void setHp(int hp) {
+        this.hp = hp;
+    }
+
+    public int getMp() {
+        return this.mp;
+    }
 }
